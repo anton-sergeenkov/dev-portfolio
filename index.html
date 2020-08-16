@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<title>Антон Сергеенков. Портфолио Frontend-разработчика</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/png" href="img/favicon/favicon.png">
+
+	<link rel="stylesheet" href="css/basic.css">
+	<link rel="stylesheet" href="css/1-starter.css">
+	<link rel="stylesheet" href="css/2-profile.css">
+	<link rel="stylesheet" href="css/3-skills.css">
+	<link rel="stylesheet" href="css/4-portfolio.css">
+	<link rel="stylesheet" href="css/5-contact.css">
+
+	<!-- <link href="module/preloader/preloader.css" rel="stylesheet" type="text/css"> -->
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css">
+</head>
+<body>
+
+	<header class="starter flex-center full-screen">
+		<nav class="starter-menu">
+			<ul>
+				<li><a href="#profile">Профайл</a></li>
+				<li><a href="#skills">Навыки</a></li>
+				<li><a href="#portfolio">Портфолио</a></li>
+				<li><a href="#contact">Связь</a></li>
+			</ul>
+		</nav>
+
+		<div class="starter-about">
+			<img src="img/starter/go.png">
+			<div class="line"></div>
+			<div class="text">
+				<p>Портфолио</p>
+				<p>frontend-разработчика</p>
+			</div>
+		</div>
+	</header>
+
+	<section class="section profile" id="profile">
+		<h2 class="header">Профайл / Frontend Developer</h2>
+		<div class="content">
+			<div class="profile-photo img-cover-top"></div>
+			<div class="profile-content">
+				<h3>Антон Сергеенков</h3>
+				<p>Frontend Developer</p>
+				<p>
+					<i class="fas fa-external-link-alt"></i>
+					<a href="https://docs.google.com/document/d/1bFV29u7COEo9mzoAMLKWbKo87WfZn4VpkRHE3SQ25FA/edit?usp=sharing" target="_blank">Резюме</a>
+				</p>
+				<p>
+					<i class="fas fa-external-link-alt"></i>
+					<a href="https://github.com/anton-sergeenkov" target="_blank">GitHub</a>
+				</p>
+				<p>
+					<i class="fas fa-external-link-alt"></i>
+					<a href="https://codepen.io/Sergeenkov/" target="_blank">CodePen</a>
+				</p>
+				<a href="https://vk.com/warnes" class="btn-dark-shadow" target="_blank">связаться со мной</a>
+			</div>
+			<div class="profile-direction">
+				<h3>Направления разработки</h3>
+				<p><i class="fab fa-cloudsmith"></i>Frontend разработка</p>
+				<p><i class="fab fa-cloudsmith"></i>Backend разработка</p>
+				<p><i class="fab fa-cloudsmith"></i>UI Design</p>
+				<p><i class="fab fa-cloudsmith"></i>Компьютерная графика</p>
+				<p><i class="fab fa-cloudsmith"></i>Проектирование инормационных систем</p>
+			</div>
+		</div>
+	</section>
+
+
+	<section class="section skills" id="skills">
+		<h2 class="header">Навыки</h2>
+		<div class="content">
+
+			<div class="skills__wrapper">
+				<div class="skills__container" v-for="tech in techContent" :style="{ gridArea: tech.grid }">
+					<div class="skills__header" v-text="tech.title"></div>
+					<ul class="skills__list">
+						<li class="skills__list-item" v-for="skill in tech.skill">{{skill}}</li>
+					</ul>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+	<section class="section portfolio" id="portfolio">
+		<h2 class="header">Портфолио <span style="color: orange">&lt;17 /&gt;</span></h2>
+		<div class="content">
+			<div class="content-detailing">
+				<div class="picture img-cover-center"></div>
+				<div class="wrapper-description"></div>
+				<div class="close img-contain" onclick="showPortfolio();"></div>
+			</div>
+			<div class="content-preview"></div>
+		</div>
+	</section>
+
+	<section class="section contact img-cover-center" id="contact">
+		<h2 class="header">Связь</h2>
+		<div class="content">
+			<a class="contact-icon flex-center" href="https://github.com/anton-sergeenkov" target="_blank"></a>
+			<a class="contact-icon flex-center" href="https://codepen.io/Sergeenkov/" target="_blank"></a>
+			<a class="contact-icon flex-center" href="https://vk.com/warnes" target="_blank"></a>
+			<a class="contact-icon flex-center" href="https://www.facebook.com/profile.php?id=100002126643722" target="_blank"></a>
+			<a class="contact-icon flex-center" href="https://www.instagram.com/anton.sergeenkov/" target="_blank"></a>
+			<a class="contact-icon flex-center" href="mailto:warnes23@yandex.ru"></a>
+		</div>
+	</section>
+
+	<!-- <div id="preloader"></div> -->
+	<script src="libs/jquery/jquery-3.3.1.min.js"></script>
+	<!-- <script src="module/preloader/preloader.js"></script> -->
+
+	<script src="api/portfolio.js"></script>
+	<script src="api/skills.js"></script>
+	<script src="libs/vue.js"></script>
+	<script src="js/vue-components.js"></script>
+
+	<script src="js/common.js"></script>
+</body>
+</html>
