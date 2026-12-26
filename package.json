@@ -1,0 +1,38 @@
+{
+  "name": "anton-sergeenkov",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "ui:local": "npm i --no-save ../nordmann-ui",
+    "build": "next build --webpack",
+    "start": "next start",
+    "gh-pages": "gh-pages -d out",
+    "commit": "git add . && git commit -m \"Bash Script Commit\" && git push origin head",
+    "create-nojekyll": "node ./node.js/nojekyll.js",
+    "copy-cv": "node ./node.js/copy-cv.js",
+    "deploy": "npm run build && npm run create-nojekyll && npm run copy-cv && npm run gh-pages && npm run commit",
+    "format": "prettier --write .",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "classnames": "^2.5.1",
+    "dotenv": "^18.0.10",
+    "next": "^16.4.6",
+    "nordmann-ui": "^1.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "eslint-plugin-prettier": "^5.5.7",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.10.0",
+    "typescript": "~6.0.3"
+  }
+}
