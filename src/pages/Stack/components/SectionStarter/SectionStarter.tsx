@@ -1,0 +1,44 @@
+import { LIST_TECHNOLOGIES_STACK } from "@/data/stack"
+import {
+  UiBadge,
+  UiSection,
+  UiPaper,
+  UiSectionTitle,
+  UiTypography,
+} from "nordmann-ui"
+
+import styles from "./SectionStarter.module.css"
+
+const SectionStarter: React.FC = () => {
+  return (
+    <UiSection theme="blue-white">
+      <UiSectionTitle
+        order={1}
+        eyebrow="Stack"
+        title="All technologies I work with"
+      />
+
+      <div className={styles.containerItems}>
+        {LIST_TECHNOLOGIES_STACK.map((elementStack, elementIndex) => (
+          <UiPaper key={elementIndex} className={styles.item}>
+            <UiTypography className={styles.title}>
+              {elementStack.title}
+            </UiTypography>
+
+            <ul className={styles.list}>
+              {elementStack.items.map((itemStack, indexStack) => (
+                <li key={indexStack} className={styles.listItem}>
+                  {itemStack.map((title, index) => (
+                    <UiBadge key={index}>{title}</UiBadge>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </UiPaper>
+        ))}
+      </div>
+    </UiSection>
+  )
+}
+
+export default SectionStarter

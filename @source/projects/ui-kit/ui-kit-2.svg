@@ -1,0 +1,29 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    version="1.1"
+    viewBox="0 0 550 470"
+    width="200px"
+    height="200px"
+    style="background-color: #f6f7f7"
+>
+    <g
+        fill="none"
+        stroke="#2e2e2e"
+        stroke-width="14.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        transform="translate(275,221)"
+    >
+        <!-- Голова: клюв слева, хохолок справа -->
+        <path d="M0 -113L-36.2 -78L0 -30.5M7.9 -141.2L36.2 -97.2L0 -58.8" />
+
+        <!-- Крылья -->
+        <path d="M-115.3 58.8L-55.4 -52L0 -13.6L55.4 -52L115.3 58.8M-27.7 -32.8L-57.6 22.6M27.7 -32.8L57.6 22.6" />
+
+        <!-- Туловище -->
+        <path d="M0 13.6L-29.4 44.1L0 74.6L29.4 44.1L0 13.6Z" />
+
+        <!-- Ствол и хвост -->
+        <path d="M0 -113L0 141.2M-35 141.2L0 88.1L35 141.2" />
+    </g>
+</svg>

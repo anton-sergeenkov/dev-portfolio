@@ -1,0 +1,11 @@
+@import "@fontsource/roboto/300.css";
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "@fontsource/roboto/700.css";
+
+html {
+  font-family: "Roboto", sans-serif;
+  /* В ui-kit прокрутка плавная. Здесь — нет: иначе при переходе на другую
+     страницу она открывалась бы на прежнем месте и прокручивалась наверх */
+  scroll-behavior: auto;
+}
