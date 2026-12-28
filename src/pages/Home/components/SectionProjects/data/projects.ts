@@ -11,20 +11,14 @@ import coverJediPanda from "./img/jedi-panda.svg"
 
 export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
   {
-    title: "Jedi Panda Game",
-    href: "https://jedi-panda-game.vercel.app",
-    src: coverJediPanda,
+    title: "Let's Code School",
+    href: "https://letscode-dev.vercel.app",
+    src: coverLetscode,
     description:
-      "A pixelated action platformer in the browser about a ronin panda with a lightsaber",
+      "Educational project: frontend development courses and mentoring",
     links: [
-      {
-        label: "Game Online",
-        href: "https://jedi-panda-game.vercel.app",
-      },
-      {
-        label: "GitHub",
-        href: "https://github.com/anton-sergeenkov/jedi-panda-game",
-      },
+      { label: "Website", href: "https://letscode-dev.vercel.app" },
+      { label: "YouTube", href: "https://www.youtube.com/c/letscode-dev" },
     ],
   },
   {
@@ -48,6 +42,23 @@ export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
     ],
   },
   {
+    title: "Jedi Panda Game",
+    href: "https://jedi-panda-game.vercel.app",
+    src: coverJediPanda,
+    description:
+      "A pixelated action platformer in the browser about a ronin panda with a lightsaber",
+    links: [
+      {
+        label: "Game Online",
+        href: "https://jedi-panda-game.vercel.app",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/anton-sergeenkov/jedi-panda-game",
+      },
+    ],
+  },
+  {
     title: "Nordmann VSCode Themes",
     href: "https://open-vsx.org/namespace/nordmann",
     src: coverNordmann,
@@ -61,17 +72,6 @@ export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
         label: "GitHub",
         href: "https://github.com/anton-sergeenkov/vscode-theme-nordmann",
       },
-    ],
-  },
-  {
-    title: "Let's Code School",
-    href: "https://letscode-dev.vercel.app",
-    src: coverLetscode,
-    description:
-      "Educational project: frontend development courses and mentoring",
-    links: [
-      { label: "Website", href: "https://letscode-dev.vercel.app" },
-      { label: "YouTube", href: "https://www.youtube.com/c/letscode-dev" },
     ],
   },
   {
