@@ -65,12 +65,12 @@ export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
   },
   {
     title: "Let's Code School",
-    href: "https://letscode-dev.github.io/",
+    href: "https://letscode-dev.vercel.app",
     src: coverLetscode,
     description:
       "Educational project: frontend development courses and mentoring",
     links: [
-      { label: "Website", href: "https://letscode-dev.github.io/" },
+      { label: "Website", href: "https://letscode-dev.vercel.app" },
       { label: "YouTube", href: "https://www.youtube.com/c/letscode-dev" },
     ],
   },
