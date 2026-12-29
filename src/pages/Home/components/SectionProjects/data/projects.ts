@@ -8,6 +8,7 @@ import coverJedicoffee from "./img/jedicoffee.svg"
 import coverNordmann from "./img/nordmann.svg"
 import coverUikit from "./img/ui-kit.svg"
 import coverJediPanda from "./img/jedi-panda.svg"
+import coverNordicRunes from "./img/nordic-runes.svg"
 
 export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
   {
@@ -71,6 +72,18 @@ export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
       {
         label: "GitHub",
         href: "https://github.com/anton-sergeenkov/vscode-theme-nordmann",
+      },
+    ],
+  },
+  {
+    title: "Nordic Runes Font",
+    href: "https://github.com/anton-sergeenkov/nordic-runes-font",
+    src: coverNordicRunes,
+    description: "A runic display font for large lettering",
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/anton-sergeenkov/nordic-runes-font",
       },
     ],
   },
