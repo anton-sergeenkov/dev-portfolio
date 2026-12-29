@@ -104,10 +104,12 @@ export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
 export const LIST_PROJECTS_FUN: IUiProjectCardsItem[] = [
   {
     title: "Berserker Blog",
-    href: "https://dzen.ru/berserker",
+    // Адрес с www: ссылки на https://dzen.ru скрывают блокировщики рекламы,
+    // и карточка остаётся без картинки и ссылки. На localhost этого не видно
+    href: "https://www.dzen.ru/berserker",
     src: coverBerserker,
     description: "Blog about Scandinavian and Slavic mythology",
-    links: [{ label: "Yandex Dzen", href: "https://dzen.ru/berserker" }],
+    links: [{ label: "Yandex Dzen", href: "https://www.dzen.ru/berserker" }],
   },
   {
     title: "Hike 'n' Ride",
