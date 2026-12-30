@@ -77,10 +77,14 @@ export const LIST_PROJECTS_DEV: IUiProjectCardsItem[] = [
   },
   {
     title: "Nordic Runes Font",
-    href: "https://github.com/anton-sergeenkov/nordic-runes-font",
+    href: "https://anton-sergeenkov.github.io/nordic-runes-font/",
     src: coverNordicRunes,
     description: "A runic display font for large lettering",
     links: [
+      {
+        label: "Website",
+        href: "https://anton-sergeenkov.github.io/nordic-runes-font/",
+      },
       {
         label: "GitHub",
         href: "https://github.com/anton-sergeenkov/nordic-runes-font",
